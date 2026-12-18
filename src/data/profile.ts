@@ -23,8 +23,6 @@ export const expertise: Expertise[] = [
   { title: 'Enterprise Software & Automation', description: 'Building supporting tools that improve ERP workflows and data management.', icon: 'code', items: ['React · TypeScript', 'Node.js · Express · NestJS', 'MySQL', 'Internal Tools & Automation'] },
 ]
 
-export const modules = ['Manufacturing', 'Job Management', 'Inventory', 'Purchasing', 'Sales', 'Planning / MRP', 'Finance', 'Accounts Payable', 'Accounts Receivable', 'General Ledger', 'Bank Reconciliation', 'Production & Scheduling']
-
 export const experience: Experience[] = [
   { project: 'Infor SyteLine ERP Development & Customization', role: 'ERP Development & Customization', period: 'Core experience', environment: 'Infor SyteLine / CloudSuite Industrial', responsibilities: ['Developing and extending Infor SyteLine to meet customer-specific business requirements through Mongoose forms, IDOs, IDO methods, event handlers, custom assemblies, SQL, and server-side business logic.'], technologies: ['Mongoose Forms', 'IDOs', 'Event Handlers', 'C# / .NET'] },
   { project: 'ERP Integration & Automation', role: 'Integration Development', period: 'Core experience', environment: 'SyteLine and external enterprise systems', responsibilities: ['Building integrations between SyteLine and external systems, including banking H2H, ACK processing, SOAP/REST APIs, file-based integrations, automated workflows, and system-to-system data exchange.'], technologies: ['Banking H2H', 'SOAP / REST', 'ACK Processing', 'Automation'] },
